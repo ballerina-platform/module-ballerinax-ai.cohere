@@ -1,0 +1,9 @@
+[plugin]
+id = "ai-cohere-compiler-plugin"
+class = "io.ballerina.lib.ai.cohere.AiCohereCompilerPlugin"
+
+[[dependency]]
+path = "../compiler-plugin/build/libs/ai.cohere-compiler-plugin-1.0.0-SNAPSHOT.jar"
+
+[[dependency]]
+path = "../compiler-plugin/build/libs/ballerina-to-openapi-2.3.0.jar"

@@ -1,0 +1,22 @@
+[package]
+authors = ["Ballerina"]
+distribution = "2201.14.0"
+icon = "icon.png"
+keywords = ["Agent", "Cohere", "Model", "Provider", "Embedding", "Vendor/Cohere", "Area/AI & Machine Learning", "Type/Model Provider", "Type/Embedding Provider", "Type/Connector", "Name/Cohere Model/Embedding Provider"]
+license = ["Apache-2.0"]
+name = "ai.cohere"
+org = "ballerinax"
+repository = "https://github.com/ballerina-platform/module-ballerinax-ai.cohere"
+version = "1.0.0"
+
+[build-options]
+observabilityIncluded = true
+
+[platform.java25]
+graalvmCompatible = true
+
+[[platform.java25.dependency]]
+groupId = "io.ballerina.lib"
+artifactId = "ai.cohere-native"
+version = "1.0.0"
+path = "../native/build/libs/ai.cohere-native-1.0.0-SNAPSHOT.jar"
